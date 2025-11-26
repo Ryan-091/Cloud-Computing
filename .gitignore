@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# Data files
+data/
+*.csv
+*.parquet
+*.json
+*.gz
+
+# Results
+results/
+output/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Hadoop/Spark
+derby.log
+metastore_db/
+
+# Environment variables
+.env
+*.env
+
+# Kaggle
+.kaggle/
+
+# Model files (large)
+models/
+*.model
+*.pkl
+
